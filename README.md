@@ -1,0 +1,2 @@
+# MobilSertifika
+[Kotlin_ile_Android_Mobil_Uygulama_Geliştirme_Temelleri__Sertifika.pdf](https://github.com/user-attachments/files/24549273/Kotlin_ile_Android_Mobil_Uygulama_Gelistirme_Temelleri__Sertifika.pdf)
